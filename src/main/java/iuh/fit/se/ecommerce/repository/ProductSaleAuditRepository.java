@@ -107,3 +107,4 @@ public interface ProductSaleAuditRepository extends JpaRepository<ProductSaleAud
     // List<Object[]> sumProductsSoldByMonth(@Param("start") LocalDateTime start, @Param("end") LocalDateTime end);
 }
 
+

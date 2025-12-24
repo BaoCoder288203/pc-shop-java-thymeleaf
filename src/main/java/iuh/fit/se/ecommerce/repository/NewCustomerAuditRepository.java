@@ -66,3 +66,4 @@ public interface NewCustomerAuditRepository extends JpaRepository<NewCustomerAud
     List<Object[]> countNewCustomersByMonth(@Param("start") LocalDateTime start, @Param("end") LocalDateTime end);
 }
 
+
